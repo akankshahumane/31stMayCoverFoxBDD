@@ -1,0 +1,7 @@
+com\coverfox\Pages\CoverfoxResultPage.class
+com\coverfox\Pages\CoverfoxAddressDetailsPage.class
+com\coverfox\Pages\CoverFoxMemberDetailsPage.class
+com\coverfox\Utils\Utility.class
+com\coverfox\DriverConfig\DriverFactory.class
+com\coverfox\Pages\CoverfoxHealthPlanPage.class
+com\coverfox\Pages\CoverFoxHomePage.class
