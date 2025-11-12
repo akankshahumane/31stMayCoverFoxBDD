@@ -103,6 +103,7 @@ public class HomePage {
 //	   softAssert.assertEquals(errorPinmsg, expectedPinErrormsg, " Pincode Error message mismatch");
 //	   softAssert.assertEquals(errorMobmsg, expectedMobErrormsg , "Mobile Error message is mismatched");
 //	   softAssert.assertAll();
+	   Reporter.log("Chages done by shubham", true);
 	}
 
 
