@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Setting browser as chrome]]>
+    </line>
+    <line>
+      <![CDATA[Actual Result 48]]>
+    </line>
+    <line>
+      <![CDATA[taking screenshot ]]>
+    </line>
+    <line>
+      <![CDATA[Closing Browser]]>
+    </line>
+    <line>
+      <![CDATA[Setting browser as chrome]]>
+    </line>
+    <line>
+      <![CDATA[taking screenshot ]]>
+    </line>
+    <line>
+      <![CDATA[Closing Browser]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-03T14:41:17 IST" name="Default suite" finished-at="2025-11-03T14:41:59 IST" duration-ms="42112">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.HealthInsuranceRunner@58a9760d]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-03T14:41:17 IST" name="Default test" finished-at="2025-11-03T14:41:59 IST" duration-ms="42112">
+      <class name="runner.HealthInsuranceRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.HealthInsuranceRunner@58a9760d]" started-at="2025-11-03T14:41:17 IST" name="setUpClass" finished-at="2025-11-03T14:41:18 IST" duration-ms="639" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@44be69aa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.HealthInsuranceRunner@58a9760d]" started-at="2025-11-03T14:41:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-03T14:41:39 IST" duration-ms="20967" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validating the Coverfox health Insaurance for single person"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Health insaurance"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [58] but found [48]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [58] but found [48]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at stepDefination.HomePage.matching_results_of_health_insaurance_plan_as(HomePage.java:79)
+at ✽.Matching results of Health insaurance plan as "58"(file:///C:/Users/KUNAL/eclipse-workspace/CoverFox_BDD/src/test/resources/coverfoxFeatureFile/homePage.feature:8)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[Setting browser as chrome]]>
+            </line>
+            <line>
+              <![CDATA[Actual Result 48]]>
+            </line>
+            <line>
+              <![CDATA[taking screenshot ]]>
+            </line>
+            <line>
+              <![CDATA[Closing Browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.HealthInsuranceRunner@58a9760d]" started-at="2025-11-03T14:41:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-03T14:41:56 IST" duration-ms="17468" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validating coverfox Address Details page error messages"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Health insaurance"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+ Pincode Error message mismatch expected [Please enter valid pincode] but found [Please enter a valid pincode]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+ Pincode Error message mismatch expected [Please enter valid pincode] but found [Please enter a valid pincode]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at stepDefination.HomePage.validate_error_message_should_displayed(HomePage.java:104)
+at ✽.Validate Error Message should displayed(file:///C:/Users/KUNAL/eclipse-workspace/CoverFox_BDD/src/test/resources/coverfoxFeatureFile/homePage.feature:16)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[Setting browser as chrome]]>
+            </line>
+            <line>
+              <![CDATA[taking screenshot ]]>
+            </line>
+            <line>
+              <![CDATA[Closing Browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.HealthInsuranceRunner@58a9760d]" started-at="2025-11-03T14:41:56 IST" name="tearDownClass" finished-at="2025-11-03T14:41:59 IST" duration-ms="2979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.HealthInsuranceRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
