@@ -6,10 +6,15 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
     features = {"src/test/resources/coverfoxFeatureFile/homePage.feature"},
     glue = {"stepDefination", "hooks"},
-    plugin = {"pretty", "html:target/cucumber-reports/reports.html"},
+    plugin = {
+        "pretty",
+        "html:target/cucumber-reports/reports.html",
+        "json:target/cucumber-reports/cucumber.json"
+    },
     publish = true,
     dryRun = false
 )
 public class HealthInsuranceRunner extends AbstractTestNGCucumberTests {
 }
+
 
