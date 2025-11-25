@@ -1,11 +1,11 @@
 package stepDefination;
 
-import java.io.IOException;
+import java.io.IOException; 
 
 import org.apache.poi.EncryptedDocumentException;
 import org.testng.Assert;
 import org.testng.Reporter;
-import org.testng.asserts.SoftAssert;
+
 
 import com.coverfox.DriverConfig.DriverFactory;
 import com.coverfox.Pages.CoverFoxHomePage;
@@ -103,6 +103,22 @@ public class HomePage {
 //	   softAssert.assertEquals(errorPinmsg, expectedPinErrormsg, " Pincode Error message mismatch");
 //	   softAssert.assertEquals(errorMobmsg, expectedMobErrormsg , "Mobile Error message is mismatched");
 //	   softAssert.assertAll();
+	   Reporter.log("Changes done by Deepak", true);
+	}
+	
+	@Given("a precondition is valid")
+	public void a_precondition_is_valid() {
+	   System.out.println("a precondition is valid");
+	}
+
+	@When("an action is performen")
+	public void an_action_is_performen() {
+	    System.out.println("an action is performen");
+	}
+
+	@Then("something should be asserted")
+	public void something_should_be_asserted() {
+	    System.out.println("something should be asserted");
 	}
 
 

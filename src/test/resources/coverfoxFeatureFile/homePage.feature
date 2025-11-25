@@ -14,3 +14,8 @@ And I click on Next button
 And I enter the age as "25" and click on Next Button
 And I click on Continue Button
 Then Validate Error Message should displayed
+
+Scenario: Validate coverfox plans for car and bike insurance
+Given a precondition is valid
+When an action is performen
+Then something should be asserted
