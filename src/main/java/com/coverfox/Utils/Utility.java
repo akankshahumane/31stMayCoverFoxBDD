@@ -68,7 +68,7 @@ public class Utility {
 	public static String readDatafromPropertiesFile(String key) throws IOException {
 		Properties properties = new Properties();
 		FileInputStream myfile = new 
-				FileInputStream("C:\\Users\\KUNAL\\eclipse-workspace\\CoverFox_BDD\\src\\main\\resources\\config\\config.properties");
+				FileInputStream("C:\\Users\\dkwan\\Downloads\\Compressed\\8_Akanksha_Mam_Repository\\31stMayCoverFoxBDD\\src\\main\\resources\\config\\config.properties");
 		properties.load(myfile);
 		String value = properties.getProperty(key);
 		System.out.println("reading key " + key + "and value is " + value);
